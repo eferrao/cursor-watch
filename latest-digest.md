@@ -1,4 +1,4 @@
-## 🖱️ Cursor Watch — 2026-11-30
+## 🖱️ Cursor Watch — 2026-12-02
 
 **Where it stands:** $29.3B (Nov 2025, Series D) — reportedly in talks for a new round at ~$50B (Apr 2026). ~$2B ARR (reported Feb 2026); company forecasting $6B+ by end of 2026. Used by 64% of Fortune 500 companies (per cursor.com/enterprise).
 
@@ -7,14 +7,14 @@
 **Shipped (latest, v— · Nov 6, 2026):** You can now talk with your agents in a realtime voice call. Describe a change out loud, ask what an agent is working on, and hear updates as the work moves forward.
 
 **Adoption signals today:**
-- [R Systems Announces Strategic Adoption of Cursor to Embed AI across SDLC](https://www.rsystems.com/news-press-release/r-systems-announces-strategic-adoption-of-cursor-to-embed-ai-across-sdlc/) — _rsystems.com_
-- [A rocket company just paid sixty billion for a code editor. Sounds insane. It isn't.](https://www.reddit.com/r/adtech/comments/1vxyfd3/a_rocket_company_just_paid_sixty_billion_for_a/) — _reddit.com_
-- [Cursor is a code editor with built-in AI completion and code generation. | Anthony Hildoer](https://www.linkedin.com/posts/hildoer_cursor-is-a-code-editor-with-built-in-ai-activity-7302321710920343553-uG-b) — _linkedin.com_
+- [Cursor (company)](https://en.wikipedia.org/wiki/Cursor_(company)) — _en.wikipedia.org_
+- [What Is Cursor? The AI Code Editor and Its Capabilities](https://builtin.com/articles/what-is-cursor-ai) — _builtin.com_
+- [Cursor AI Adoption Trends: Real Data from the Fastest Growing Coding Tool](https://opsera.ai/blog/cursor-ai-adoption-trends-real-data-from-the-fastest-growing-coding-tool) — _opsera.ai_
 
 **In the news:**
-- [AI-Powered Coding Tool Anysphere Raises $900M at $9.9B Valuation](https://news.crunchbase.com/ai/anysphere-cursor-venture-funding-thrive/) — _news.crunchbase.com_
-- [Anysphere (Cursor AI) IPO Timeline and Financing Details](https://forgeglobal.com/anysphere_ipo/) — _forgeglobal.com_
-- [Anysphere (Cursor) Valuation](https://www.pminsights.com/companies/anysphere-cursor) — _pminsights.com_
+- [Cursor hits $50B valuation in quick re-raise](https://dealroom.co/news/138472-cursor-hits-50b-valuation-in-quick-re-raise/) — _dealroom.co_
+- [Cursor is raising $2 billion at a $50 billion valuation as AI coding tools become the fastest-growing software category](https://thenextweb.com/news/cursor-anysphere-2-billion-funding-50-billion-valuation-ai-coding) — _thenextweb.com_
+- [AI startup Cursor raises $2.3 billion funding round at $29.3 billion valuation](https://www.cnbc.com/2025/11/13/cursor-ai-startup-funding-round-valuation.html) — _cnbc.com_
 
 **▶️ Watch it built:** [Cursor AI Tutorial for Beginners: Build an App with AI (2026)](https://www.youtube.com/watch?v=oQDCAJnr1aU)
 
