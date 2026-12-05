@@ -1,4 +1,4 @@
-## 🖱️ Cursor Watch — 2026-12-04
+## 🖱️ Cursor Watch — 2026-12-05
 
 **Where it stands:** $29.3B (Nov 2025, Series D) — reportedly in talks for a new round at ~$50B (Apr 2026). ~$2B ARR (reported Feb 2026); company forecasting $6B+ by end of 2026. Used by 64% of Fortune 500 companies (per cursor.com/enterprise).
 
@@ -12,9 +12,9 @@
 - [What Is Cursor? The AI Code Editor and Its Capabilities](https://builtin.com/articles/what-is-cursor-ai) — _builtin.com_
 
 **In the news:**
-- [Cursor tops $4B annualized revenue](https://dealroom.co/news/134107-cursor-tops-4b-annualized-revenue-june-2026/) — _dealroom.co_
-- [Cursor is raising $2 billion at a $50 billion valuation as AI coding tools become the fastest-growing software category](https://thenextweb.com/news/cursor-anysphere-2-billion-funding-50-billion-valuation-ai-coding) — _thenextweb.com_
-- [AI startup Cursor raises $2.3 billion funding round at $29.3 billion valuation](https://www.cnbc.com/2025/11/13/cursor-ai-startup-funding-round-valuation.html) — _cnbc.com_
+- [Anysphere raises $900M at $9.9B valuation for Cursor AI | Mary Ann Azevedo posted on the topic](https://www.linkedin.com/posts/maryannazevedo_ai-powered-coding-tool-anysphere-raises-900m-activity-7337932274593603585-oT8-) — _linkedin.com_
+- [Cursor, an AI coding darling, now worth over $29B](https://www.linkedin.com/news/story/cursor-an-ai-coding-darling-now-worth-over-29b-6766332/) — _linkedin.com_
+- [Investors Court Anysphere with $18 to $20 Billion Valuation](https://www.theinformation.com/briefings/investors-court-anysphere-18-20-billion-valuation) — _theinformation.com_
 
 **▶️ Watch it built:** [Cursor AI Tutorial for Beginners: Build an App with AI (2026)](https://www.youtube.com/watch?v=oQDCAJnr1aU)
 
