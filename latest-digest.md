@@ -1,4 +1,4 @@
-## 🖱️ Cursor Watch — 2026-12-05
+## 🖱️ Cursor Watch — 2026-12-06
 
 **Where it stands:** $29.3B (Nov 2025, Series D) — reportedly in talks for a new round at ~$50B (Apr 2026). ~$2B ARR (reported Feb 2026); company forecasting $6B+ by end of 2026. Used by 64% of Fortune 500 companies (per cursor.com/enterprise).
 
@@ -7,9 +7,9 @@
 **Shipped (latest, v— · Nov 6, 2026):** You can now talk with your agents in a realtime voice call. Describe a change out loud, ask what an agent is working on, and hear updates as the work moves forward.
 
 **Adoption signals today:**
-- [Cursor: AI Coding Agent for Building Ambitious Software](https://cursor.com/) — _cursor.com_
-- [Cursor (company)](https://en.wikipedia.org/wiki/Cursor_(company)) — _en.wikipedia.org_
-- [What Is Cursor? The AI Code Editor and Its Capabilities](https://builtin.com/articles/what-is-cursor-ai) — _builtin.com_
+- [R Systems Announces Strategic Adoption of Cursor to Embed AI into ...](https://www.businesswire.com/news/home/20250722972470/en/R-Systems-Announces-Strategic-Adoption-of-Cursor-to-Embed-AI-into-Every-Stage-of-Software-Development) — _businesswire.com_
+- [Why the Cursor Acquisition Should Concern Every Software Developer](https://www.reddit.com/r/Anthropic/comments/1u8ci29/why_the_cursor_acquisition_should_concern_every/) — _reddit.com_
+- [Cursor is a code editor with built-in AI completion and code generation. | Anthony Hildoer](https://www.linkedin.com/posts/hildoer_cursor-is-a-code-editor-with-built-in-ai-activity-7302321710920343553-uG-b) — _linkedin.com_
 
 **In the news:**
 - [Anysphere raises $900M at $9.9B valuation for Cursor AI | Mary Ann Azevedo posted on the topic](https://www.linkedin.com/posts/maryannazevedo_ai-powered-coding-tool-anysphere-raises-900m-activity-7337932274593603585-oT8-) — _linkedin.com_
