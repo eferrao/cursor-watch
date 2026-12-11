@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10 01:20 UTC",
-  "as_of": "2026-12-10",
+  "generated_at": "2026-12-11 04:13 UTC",
+  "as_of": "2026-12-11",
   "company": {
     "product": "Cursor",
     "company_name": "Anysphere",
@@ -104,186 +104,9 @@
       "source": "https://cursor.com/changelog"
     }
   ],
-  "changelog": [
-    {
-      "version": "\u2014",
-      "date": "Dec 7, 2026",
-      "url": "https://cursor.com/changelog/multiplayer-slack",
-      "summary": "Enter fullscreen modeExit fullscreen mode"
-    },
-    {
-      "version": "\u2014",
-      "date": "Nov 6, 2026",
-      "url": "https://cursor.com/changelog/voice-chat",
-      "summary": "You can now talk with your agents in a realtime voice call. Describe a change out loud, ask what an agent is working on, and hear updates as the work moves forward."
-    },
-    {
-      "version": "\u2014",
-      "date": "Nov 5, 2026",
-      "url": "https://cursor.com/changelog/build-live-apps",
-      "summary": "Agents have lowered the cost of writing code, but most apps and tools that users build never make it off of localhost."
-    },
-    {
-      "version": "\u2014",
-      "date": "Oct 20, 2026",
-      "url": "https://cursor.com/changelog/agent-sdk",
-      "summary": "Enter fullscreen modeExit fullscreen mode"
-    },
-    {
-      "version": "\u2014",
-      "date": "Oct 16, 2026",
-      "url": "https://cursor.com/changelog/cloud-agent-canvases-and-environments",
-      "summary": "Enter fullscreen modeExit fullscreen mode"
-    }
-  ],
-  "news": [
-    {
-      "title": "Anysphere raises $900M at $9.9B valuation for Cursor AI | Mary Ann Azevedo posted on the topic",
-      "url": "https://www.linkedin.com/posts/maryannazevedo_ai-powered-coding-tool-anysphere-raises-900m-activity-7337932274593603585-oT8-",
-      "source": "linkedin.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Anysphere reportedly raises $100M for its AI-driven Cursor code editor",
-      "url": "https://siliconangle.com/2024/12/20/anysphere-reportedly-raises-100m-ai-driven-cursor-code-editor/",
-      "source": "siliconangle.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "United States AI Coding App Cursor Creator Anysphere Raised $2.3 Billion in Series ...",
-      "url": "https://www.caproasia.com/2025/11/15/united-states-ai-coding-app-cursor-creator-anysphere-raised-2-3-billion-in-series-d-funding-at-29-3-billion-valuation-founded-in-2022-by-mit-graduates-sualeh-asif-arvid-lunnemark-aman-sanger-mi/",
-      "source": "caproasia.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Cursor maker, Anysphere, said to weigh investment offers at $30B valuation",
-      "url": "https://www.linkedin.com/pulse/cursor-maker-anysphere-said-weigh-investment-offers-30b-valuation-dxatf",
-      "source": "linkedin.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Cursor's valuation exceeds $10 billion by 2029 - Manifold Markets",
-      "url": "https://manifold.markets/m2/cursors-valuation-exceeds-10-billio",
-      "source": "manifold.markets",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Investors Court Anysphere with $18 to $20 Billion Valuation",
-      "url": "https://www.theinformation.com/briefings/investors-court-anysphere-18-20-billion-valuation",
-      "source": "theinformation.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Cursor News | December, 2026 (STARTUP EDITION) - Mean CEO's BLOG",
-      "url": "https://blog.mean.ceo/cursor-news-december-2026/",
-      "source": "blog.mean.ceo",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Anysphere and Cursor: Company, Growth and Valuation",
-      "url": "https://enterprisedna.co/resources/news/spacex-cursor-60-billion-ai-coding-acquisition-2026/",
-      "source": "enterprisedna.co",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Cursor is raising $2 billion at a $50 billion valuation as AI coding tools become the fastest-growing software category",
-      "url": "https://thenextweb.com/news/cursor-anysphere-2-billion-funding-50-billion-valuation-ai-coding",
-      "source": "thenextweb.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "OpenAI Is Cutting Off Cursor: What Developers Should Do | Exodata",
-      "url": "https://exodata.io/openai-cutting-off-cursor-what-developers-should-do/",
-      "source": "exodata.io",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Cursor named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Enterprise AI Coding Agents",
-      "url": "https://cursor.com/blog/cursor-leads-gartner-mq-2026",
-      "source": "cursor.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Cursor Builds General AI Agent to Rival Claude Cowork",
-      "url": "https://securityonline.info/cursor-ai-agent-claude-cowork/",
-      "source": "securityonline.info",
-      "seen": "2026-12-10"
-    }
-  ],
-  "adoption_signals": [
-    {
-      "title": "Cursor: AI Coding Agent for Building Ambitious Software",
-      "url": "https://cursor.com/",
-      "source": "cursor.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Cursor (company)",
-      "url": "https://en.wikipedia.org/wiki/Cursor_(company)",
-      "source": "en.wikipedia.org",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "If AI writes and tests the code, what are the developers roles now? : r/cursor",
-      "url": "https://www.reddit.com/r/cursor/comments/1u6yq3l/if_ai_writes_and_tests_the_code_what_are_the/",
-      "source": "reddit.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Salesforce bets on AI code editor Cursor for 20000 engineers | Matt at Tech Retriever posted on the topic",
-      "url": "https://www.linkedin.com/posts/tech-retriever_salesforce-gave-cursor-to-20000-engineers-activity-7439974131695104000-5LpP",
-      "source": "linkedin.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "What Is Cursor? The AI Code Editor and Its Capabilities",
-      "url": "https://builtin.com/articles/what-is-cursor-ai",
-      "source": "builtin.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Introducing Cursor for Enterprise",
-      "url": "https://cursor.com/blog/enterprise",
-      "source": "cursor.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Cursor for Enterprise \u2014 Trusted by 64% of Fortune 500 companies",
-      "url": "https://cursor.com/enterprise",
-      "source": "cursor.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Cursor Alternatives for Enterprise (2026)",
-      "url": "https://www.truefoundry.com/blog/cursor-alternatives-enterprise",
-      "source": "truefoundry.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Cursor & Enterprise environments",
-      "url": "https://www.reddit.com/r/cursor/comments/1s20lmf/cursor_enterprise_environments/",
-      "source": "reddit.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "MCP Project Standards Management Tool: Making AI-Assisted Development More Standardized",
-      "url": "https://forum.cursor.com/t/mcp-project-standards-management-tool-making-ai-assisted-development-more-standardized/133933",
-      "source": "forum.cursor.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Boosting Team Code Generation Adoption & Cursor UX: Our Enterprise Java Journey",
-      "url": "https://forum.cursor.com/t/boosting-team-code-generation-adoption-cursor-ux-our-enterprise-java-journey/133303",
-      "source": "forum.cursor.com",
-      "seen": "2026-12-10"
-    },
-    {
-      "title": "Cursor \u00b7 Careers",
-      "url": "https://cursor.com/careers",
-      "source": "cursor.com",
-      "seen": "2026-12-10"
-    }
-  ],
+  "changelog": [],
+  "news": [],
+  "adoption_signals": [],
   "videos": [
     {
       "title": "Cursor AI Tutorial for Beginners: Build an App with AI (2026)",
@@ -294,26 +117,6 @@
       "title": "How To Use Cursor AI 2.0 \u2014 Full Tutorial for Beginners (2026)",
       "id": "-PcOTX15geI",
       "note": "Full workflow walkthrough"
-    },
-    {
-      "title": "Cursor AI Composer Agent - Idea to Full Stack App in Minutes",
-      "id": "nV053fD3mJI",
-      "note": ""
-    },
-    {
-      "title": "how to make an iOS app with cursor and xcode | easy tutorial | no coding experience required",
-      "id": "9cUBa3Z_kGc",
-      "note": ""
-    },
-    {
-      "title": "Cursor AI Tutorial for Beginners (2026): Build Your First App Step by Step",
-      "id": "01NzkTuXeV4",
-      "note": ""
-    },
-    {
-      "title": "Cursor AI Tutorial for Beginners: Build a Modern Portfolio Website Fast",
-      "id": "tFmZudTaTA8",
-      "note": ""
     }
   ]
 }
